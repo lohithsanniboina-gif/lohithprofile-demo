@@ -1,4 +1,4 @@
 # lohithprofile-demo
 This is my frist repository.
 <br>
-Author - lohith sanniboina (sanni)
+Author - lohith sanniboina (sanniboina)
